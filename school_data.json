@@ -1,0 +1,413 @@
+{
+  "next_ids": {
+    "student": 6,
+    "teacher": 4,
+    "course": 6
+  },
+  "students": [
+    {
+      "student_id": 1,
+      "name": "Анна Козлова",
+      "email": "anna@mail.ru",
+      "completed_courses": [],
+      "homework_submissions": [
+        {
+          "homework_id": 1,
+          "student_id": 1,
+          "score": 9,
+          "submitted_at": "2026-06-05T12:30:10.014879",
+          "feedback": ""
+        },
+        {
+          "homework_id": 1,
+          "student_id": 1,
+          "score": 8,
+          "submitted_at": "2026-06-05T12:30:10.014883",
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "student_id": 2,
+      "name": "Борис Николаев",
+      "email": "boris@mail.ru",
+      "completed_courses": [],
+      "homework_submissions": [
+        {
+          "homework_id": 1,
+          "student_id": 2,
+          "score": 9,
+          "submitted_at": "2026-06-05T12:30:10.014887",
+          "feedback": ""
+        },
+        {
+          "homework_id": 1,
+          "student_id": 2,
+          "score": 8,
+          "submitted_at": "2026-06-05T12:30:10.014889",
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "student_id": 3,
+      "name": "Виктория Смирнова",
+      "email": "vika@mail.ru",
+      "completed_courses": [],
+      "homework_submissions": [
+        {
+          "homework_id": 1,
+          "student_id": 3,
+          "score": 9,
+          "submitted_at": "2026-06-05T12:30:10.014892",
+          "feedback": ""
+        },
+        {
+          "homework_id": 1,
+          "student_id": 3,
+          "score": 8,
+          "submitted_at": "2026-06-05T12:30:10.014895",
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "student_id": 4,
+      "name": "Григорий Волков",
+      "email": "grigory@mail.ru",
+      "completed_courses": [],
+      "homework_submissions": [
+        {
+          "homework_id": 1,
+          "student_id": 4,
+          "score": 9,
+          "submitted_at": "2026-06-05T12:30:10.014898",
+          "feedback": ""
+        },
+        {
+          "homework_id": 1,
+          "student_id": 4,
+          "score": 8,
+          "submitted_at": "2026-06-05T12:30:10.014900",
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "student_id": 5,
+      "name": "Дарья Лебедева",
+      "email": "darya@mail.ru",
+      "completed_courses": [],
+      "homework_submissions": [
+        {
+          "homework_id": 1,
+          "student_id": 5,
+          "score": 9,
+          "submitted_at": "2026-06-05T12:30:10.014903",
+          "feedback": ""
+        },
+        {
+          "homework_id": 1,
+          "student_id": 5,
+          "score": 8,
+          "submitted_at": "2026-06-05T12:30:10.014906",
+          "feedback": ""
+        }
+      ]
+    }
+  ],
+  "teachers": [
+    {
+      "teacher_id": 1,
+      "name": "Иван Петров",
+      "specialization": "Python Development",
+      "completed_courses_history": []
+    },
+    {
+      "teacher_id": 2,
+      "name": "Мария Сидорова",
+      "specialization": "Web Development",
+      "completed_courses_history": []
+    },
+    {
+      "teacher_id": 3,
+      "name": "Алексей Иванов",
+      "specialization": "Data Science",
+      "completed_courses_history": []
+    }
+  ],
+  "courses": [
+    {
+      "course_id": 1,
+      "title": "Python Basics",
+      "topic": "Основы Python",
+      "status": "активен",
+      "enrolled_students": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "teacher_id": 1,
+      "grades": {
+        "1": [
+          5,
+          4
+        ],
+        "2": [
+          5,
+          4
+        ],
+        "3": [
+          5,
+          4
+        ],
+        "4": [
+          5,
+          4
+        ],
+        "5": [
+          5,
+          4
+        ]
+      },
+      "modules": [
+        {
+          "module_id": 1,
+          "title": "Введение в Python",
+          "description": "Основы синтаксиса",
+          "lessons": [
+            {
+              "lesson_id": 1,
+              "title": "Переменные и типы данных",
+              "content": "Изучаем int, str, bool...",
+              "homework": {
+                "homework_id": 1,
+                "title": "ДЗ 1.1: Переменные",
+                "description": "Создайте 5 переменных разных типов",
+                "max_score": 10,
+                "deadline": null
+              }
+            },
+            {
+              "lesson_id": 2,
+              "title": "Условные операторы",
+              "content": "if, elif, else",
+              "homework": {
+                "homework_id": 1,
+                "title": "ДЗ 1.2: Условия",
+                "description": "Напишите калькулятор",
+                "max_score": 10,
+                "deadline": null
+              }
+            }
+          ]
+        },
+        {
+          "module_id": 2,
+          "title": "Структуры данных",
+          "description": "Списки, словари, кортежи",
+          "lessons": [
+            {
+              "lesson_id": 1,
+              "title": "Списки и кортежи",
+              "content": "Работа с последовательностями",
+              "homework": null
+            },
+            {
+              "lesson_id": 2,
+              "title": "Словари и множества",
+              "content": "Хэш-таблицы",
+              "homework": null
+            }
+          ]
+        }
+      ],
+      "homework_submissions": {
+        "1": [
+          {
+            "homework_id": 1,
+            "student_id": 1,
+            "score": 9,
+            "submitted_at": "2026-06-05T12:30:10.014879",
+            "feedback": ""
+          },
+          {
+            "homework_id": 1,
+            "student_id": 1,
+            "score": 8,
+            "submitted_at": "2026-06-05T12:30:10.014883",
+            "feedback": ""
+          }
+        ],
+        "2": [
+          {
+            "homework_id": 1,
+            "student_id": 2,
+            "score": 9,
+            "submitted_at": "2026-06-05T12:30:10.014887",
+            "feedback": ""
+          },
+          {
+            "homework_id": 1,
+            "student_id": 2,
+            "score": 8,
+            "submitted_at": "2026-06-05T12:30:10.014889",
+            "feedback": ""
+          }
+        ],
+        "3": [
+          {
+            "homework_id": 1,
+            "student_id": 3,
+            "score": 9,
+            "submitted_at": "2026-06-05T12:30:10.014892",
+            "feedback": ""
+          },
+          {
+            "homework_id": 1,
+            "student_id": 3,
+            "score": 8,
+            "submitted_at": "2026-06-05T12:30:10.014895",
+            "feedback": ""
+          }
+        ],
+        "4": [
+          {
+            "homework_id": 1,
+            "student_id": 4,
+            "score": 9,
+            "submitted_at": "2026-06-05T12:30:10.014898",
+            "feedback": ""
+          },
+          {
+            "homework_id": 1,
+            "student_id": 4,
+            "score": 8,
+            "submitted_at": "2026-06-05T12:30:10.014900",
+            "feedback": ""
+          }
+        ],
+        "5": [
+          {
+            "homework_id": 1,
+            "student_id": 5,
+            "score": 9,
+            "submitted_at": "2026-06-05T12:30:10.014903",
+            "feedback": ""
+          },
+          {
+            "homework_id": 1,
+            "student_id": 5,
+            "score": 8,
+            "submitted_at": "2026-06-05T12:30:10.014906",
+            "feedback": ""
+          }
+        ]
+      },
+      "start_date": "2026-06-05T12:30:10.014830",
+      "end_date": null
+    },
+    {
+      "course_id": 2,
+      "title": "Advanced Python",
+      "topic": "Продвинутый Python",
+      "status": "активен",
+      "enrolled_students": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "teacher_id": 1,
+      "grades": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      },
+      "modules": [],
+      "homework_submissions": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      },
+      "start_date": "2026-06-05T12:30:10.014838",
+      "end_date": null
+    },
+    {
+      "course_id": 3,
+      "title": "Web Development",
+      "topic": "HTML/CSS/JS",
+      "status": "активен",
+      "enrolled_students": [
+        1,
+        2,
+        3
+      ],
+      "teacher_id": 2,
+      "grades": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "modules": [],
+      "homework_submissions": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "start_date": "2026-06-05T12:30:10.014840",
+      "end_date": null
+    },
+    {
+      "course_id": 4,
+      "title": "Data Analysis",
+      "topic": "Анализ данных",
+      "status": "активен",
+      "enrolled_students": [
+        4,
+        5
+      ],
+      "teacher_id": 3,
+      "grades": {
+        "4": [],
+        "5": []
+      },
+      "modules": [],
+      "homework_submissions": {
+        "4": [],
+        "5": []
+      },
+      "start_date": "2026-06-05T12:30:10.014841",
+      "end_date": null
+    },
+    {
+      "course_id": 5,
+      "title": "Machine Learning",
+      "topic": "Машинное обучение",
+      "status": "активен",
+      "enrolled_students": [
+        4,
+        5
+      ],
+      "teacher_id": 3,
+      "grades": {
+        "4": [],
+        "5": []
+      },
+      "modules": [],
+      "homework_submissions": {
+        "4": [],
+        "5": []
+      },
+      "start_date": "2026-06-05T12:30:10.014842",
+      "end_date": null
+    }
+  ]
+}
